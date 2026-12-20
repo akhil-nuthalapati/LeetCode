@@ -1,20 +1,32 @@
 class Solution {
     public long subArrayRanges(int[] nums) {
-        return maxima(nums) + maxima(Arrays.stream(nums).map(x -> -x).toArray());
-    }
-
-    private long maxima(int[] nums) {
-        int n = nums.length, top = 0;
-        int[] stack = new int[n + 2];
-        stack[0] = -1;
-        long total = 0;
-        for (int r = 0; r <= n; r++) {
-            while (top > 0 && (r == n || nums[stack[top]] <= nums[r])) {
-                int i = stack[top--], l = stack[top];
-                total += (long) nums[i] * (i - l) * (r - i);
+        int n = nums.length;
+        long sumMax = 0;
+        long sumMin = 0;
+        for (int i = 0; i < n; i++) {
+            int left = i - 1;
+            while (left >= 0 && nums[left] <= nums[i]) {
+                left--;
             }
-            stack[++top] = r;
+            int right = i + 1;
+            while (right < n && nums[right] < nums[i]) {
+                right++;
+            }
+            long count = (long)(i - left) * (right - i);
+            sumMax += count * nums[i];
         }
-        return total;
+        for (int i = 0; i < n; i++) {
+            int left = i - 1;
+            while (left >= 0 && nums[left] >= nums[i]) {
+                left--;
+            }
+            int right = i + 1;
+            while (right < n && nums[right] > nums[i]) {
+                right++;
+            }
+            long count = (long)(i - left) * (right - i);
+            sumMin += count * nums[i];
+        }
+        return sumMax - sumMin;
     }
 }
