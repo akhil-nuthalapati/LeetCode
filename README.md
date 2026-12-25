@@ -20,6 +20,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0040-combination-sum-ii](https://github.com/akhil-nuthalapati/LeetCode/tree/master/0040-combination-sum-ii) |
 | [0046-permutations](https://github.com/akhil-nuthalapati/LeetCode/tree/master/0046-permutations) |
 | [0048-rotate-image](https://github.com/akhil-nuthalapati/LeetCode/tree/master/0048-rotate-image) |
+| [0051-n-queens](https://github.com/akhil-nuthalapati/LeetCode/tree/master/0051-n-queens) |
 | [0053-maximum-subarray](https://github.com/akhil-nuthalapati/LeetCode/tree/master/0053-maximum-subarray) |
 | [0054-spiral-matrix](https://github.com/akhil-nuthalapati/LeetCode/tree/master/0054-spiral-matrix) |
 | [0066-plus-one](https://github.com/akhil-nuthalapati/LeetCode/tree/master/0066-plus-one) |
@@ -262,6 +263,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0039-combination-sum](https://github.com/akhil-nuthalapati/LeetCode/tree/master/0039-combination-sum) |
 | [0040-combination-sum-ii](https://github.com/akhil-nuthalapati/LeetCode/tree/master/0040-combination-sum-ii) |
 | [0046-permutations](https://github.com/akhil-nuthalapati/LeetCode/tree/master/0046-permutations) |
+| [0051-n-queens](https://github.com/akhil-nuthalapati/LeetCode/tree/master/0051-n-queens) |
 | [0078-subsets](https://github.com/akhil-nuthalapati/LeetCode/tree/master/0078-subsets) |
 | [0090-subsets-ii](https://github.com/akhil-nuthalapati/LeetCode/tree/master/0090-subsets-ii) |
 | [0301-remove-invalid-parentheses](https://github.com/akhil-nuthalapati/LeetCode/tree/master/0301-remove-invalid-parentheses) |
@@ -678,4 +680,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0319-bulb-switcher](https://github.com/akhil-nuthalapati/LeetCode/tree/master/0319-bulb-switcher) |
+## Algorithm X
+|  |
+| ------- |
+| [0051-n-queens](https://github.com/akhil-nuthalapati/LeetCode/tree/master/0051-n-queens) |
 <!---LeetCode Topics End-->
