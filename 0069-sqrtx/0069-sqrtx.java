@@ -1,18 +1,11 @@
 class Solution {
-    public int mySqrt(int x) {
-        int high = x;
-        int low = 0;
-        int ans = 1;
-        while(low <= high){
-            int mid = low + (high - low)/2;
-            if((long)mid * mid > x){
-                high = mid-1;
-            }
-            else{
-                low = mid+1;
-                ans = mid;
-            }
+    public int mySqrt(int n) {
+        if (n < 2) return n;
+        int bits = 32 - Integer.numberOfLeadingZeros(n);
+        long x = 1L << ((bits + 1) / 2);
+        while (x * x > n) {
+            x = (x + n / x) / 2;
         }
-        return ans;
+        return (int) x;
     }
 }
