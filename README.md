@@ -112,6 +112,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0033-search-in-rotated-sorted-array](https://github.com/akhil-nuthalapati/LeetCode/tree/master/0033-search-in-rotated-sorted-array) |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/akhil-nuthalapati/LeetCode/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0035-search-insert-position](https://github.com/akhil-nuthalapati/LeetCode/tree/master/0035-search-insert-position) |
+| [0069-sqrtx](https://github.com/akhil-nuthalapati/LeetCode/tree/master/0069-sqrtx) |
 | [0074-search-a-2d-matrix](https://github.com/akhil-nuthalapati/LeetCode/tree/master/0074-search-a-2d-matrix) |
 | [0240-search-a-2d-matrix-ii](https://github.com/akhil-nuthalapati/LeetCode/tree/master/0240-search-a-2d-matrix-ii) |
 | [0349-intersection-of-two-arrays](https://github.com/akhil-nuthalapati/LeetCode/tree/master/0349-intersection-of-two-arrays) |
@@ -458,6 +459,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0060-permutation-sequence](https://github.com/akhil-nuthalapati/LeetCode/tree/master/0060-permutation-sequence) |
 | [0066-plus-one](https://github.com/akhil-nuthalapati/LeetCode/tree/master/0066-plus-one) |
 | [0067-add-binary](https://github.com/akhil-nuthalapati/LeetCode/tree/master/0067-add-binary) |
+| [0069-sqrtx](https://github.com/akhil-nuthalapati/LeetCode/tree/master/0069-sqrtx) |
 | [0189-rotate-array](https://github.com/akhil-nuthalapati/LeetCode/tree/master/0189-rotate-array) |
 | [0319-bulb-switcher](https://github.com/akhil-nuthalapati/LeetCode/tree/master/0319-bulb-switcher) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/akhil-nuthalapati/LeetCode/tree/master/0453-minimum-moves-to-equal-array-elements) |
@@ -713,4 +715,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/akhil-nuthalapati/LeetCode/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+## Newton's Method
+|  |
+| ------- |
+| [0069-sqrtx](https://github.com/akhil-nuthalapati/LeetCode/tree/master/0069-sqrtx) |
 <!---LeetCode Topics End-->
