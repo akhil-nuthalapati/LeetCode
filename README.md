@@ -40,6 +40,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0128-longest-consecutive-sequence](https://github.com/akhil-nuthalapati/LeetCode/tree/master/0128-longest-consecutive-sequence) |
 | [0169-majority-element](https://github.com/akhil-nuthalapati/LeetCode/tree/master/0169-majority-element) |
 | [0189-rotate-array](https://github.com/akhil-nuthalapati/LeetCode/tree/master/0189-rotate-array) |
+| [0204-count-primes](https://github.com/akhil-nuthalapati/LeetCode/tree/master/0204-count-primes) |
 | [0229-majority-element-ii](https://github.com/akhil-nuthalapati/LeetCode/tree/master/0229-majority-element-ii) |
 | [0240-search-a-2d-matrix-ii](https://github.com/akhil-nuthalapati/LeetCode/tree/master/0240-search-a-2d-matrix-ii) |
 | [0283-move-zeroes](https://github.com/akhil-nuthalapati/LeetCode/tree/master/0283-move-zeroes) |
@@ -362,6 +363,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Enumeration
 |  |
 | ------- |
+| [0204-count-primes](https://github.com/akhil-nuthalapati/LeetCode/tree/master/0204-count-primes) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/akhil-nuthalapati/LeetCode/tree/master/3411-maximum-subarray-with-equal-products) |
 | [3713-longest-balanced-substring-i](https://github.com/akhil-nuthalapati/LeetCode/tree/master/3713-longest-balanced-substring-i) |
 | [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/akhil-nuthalapati/LeetCode/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
@@ -477,6 +479,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0067-add-binary](https://github.com/akhil-nuthalapati/LeetCode/tree/master/0067-add-binary) |
 | [0069-sqrtx](https://github.com/akhil-nuthalapati/LeetCode/tree/master/0069-sqrtx) |
 | [0189-rotate-array](https://github.com/akhil-nuthalapati/LeetCode/tree/master/0189-rotate-array) |
+| [0204-count-primes](https://github.com/akhil-nuthalapati/LeetCode/tree/master/0204-count-primes) |
 | [0319-bulb-switcher](https://github.com/akhil-nuthalapati/LeetCode/tree/master/0319-bulb-switcher) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/akhil-nuthalapati/LeetCode/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/akhil-nuthalapati/LeetCode/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
@@ -665,6 +668,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Number Theory
 |  |
 | ------- |
+| [0204-count-primes](https://github.com/akhil-nuthalapati/LeetCode/tree/master/0204-count-primes) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/akhil-nuthalapati/LeetCode/tree/master/3411-maximum-subarray-with-equal-products) |
 ## Rolling Hash
 |  |
@@ -741,4 +745,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0037-sudoku-solver](https://github.com/akhil-nuthalapati/LeetCode/tree/master/0037-sudoku-solver) |
+## Primality Test
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/akhil-nuthalapati/LeetCode/tree/master/0204-count-primes) |
+## Sieve Theory
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/akhil-nuthalapati/LeetCode/tree/master/0204-count-primes) |
+## Prime Number Sieve
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/akhil-nuthalapati/LeetCode/tree/master/0204-count-primes) |
 <!---LeetCode Topics End-->
