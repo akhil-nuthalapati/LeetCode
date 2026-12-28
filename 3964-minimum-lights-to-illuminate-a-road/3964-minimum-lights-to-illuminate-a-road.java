@@ -1,22 +1,37 @@
 class Solution {
     public int minLights(int[] lights) {
         int n = lights.length;
-        int[] far = new int[n];
-        Arrays.fill(far, -1);
+        int[] diff = new int[n + 1];
+
+        // Mark illuminated ranges
         for (int i = 0; i < n; i++) {
-            int v = lights[i];
-            if (v == 0) continue;
-            int l = Math.max(0, i - v), r = Math.min(n - 1, i + v);
-            far[l] = Math.max(far[l], r);
-        }
-        int reach = -1, count = 0;
-        for (int p = 0; p < n; p++) {
-            reach = Math.max(reach, far[p]);
-            if (reach < p) {
-                count++;
-                reach = p + 2;
+            if (lights[i] > 0) {
+                int left = Math.max(0, i - lights[i]);
+                int right = Math.min(n - 1, i + lights[i]);
+
+                diff[left]++;
+                diff[right + 1]--;
             }
         }
+
+        // Calculate prefix sum
+        for (int i = 1; i < n; i++) {
+            diff[i] += diff[i - 1];
+        }
+
+        // Greedy traversal
+        int count = 0;
+        int i = 0;
+
+        while (i < n) {
+            if (diff[i] == 0) {
+                count++;
+                i += 3;
+            } else {
+                i++;
+            }
+        }
+
         return count;
     }
 }
